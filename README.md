@@ -1,5 +1,10 @@
 # agent-loop
 
+[![ci](https://github.com/Pradyum-io/agent-loop/actions/workflows/ci.yml/badge.svg)](https://github.com/Pradyum-io/agent-loop/actions/workflows/ci.yml)
+![python](https://img.shields.io/badge/python-3.10%2B-09090b?style=flat&labelColor=18181b&color=22c55e)
+![deps](https://img.shields.io/badge/dependencies-0-09090b?style=flat&labelColor=18181b&color=22c55e)
+![license](https://img.shields.io/badge/license-MIT-09090b?style=flat&labelColor=18181b&color=27272a)
+
 > lightweight, zero-dependency python runtime for autonomous ai agents & tool-calling loops.
 
 ---
